@@ -809,4 +809,5 @@ app.get("/", async function(req, res) {
 });
 
 // 只绑定本地回环：代理与订阅页不对外网直接暴露，外部访问一律走 Cloudflare 隧道
-app.listen(PORT, '127.0.0.1', () => console.log(`http server is running on 127.0.0.1:${PORT}!`));
+//app.listen(PORT, '127.0.0.1', () => console.log(`http server is running on 127.0.0.1:${PORT}!`));
+app.listen(PORT, () => console.log(`http server is running on port:${PORT}!`));
